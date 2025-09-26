@@ -1,0 +1,37 @@
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+#board-container {
+    display: grid;
+    border: 2px solid #6c757d; /* Bootstrap secondary color */
+}
+
+.cell {
+    width: 100px;
+    height: 100px;
+    border: 2px solid #6c757d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.cell:hover {
+    background-color: #495057; /* Bootstrap dark grey */
+}
+
+.cell.X {
+    color: #0dcaf0; /* Bootstrap info color */
+}
+
+.cell.O {
+    color: #ffc107; /* Bootstrap warning color */
+}
+
+.cell.win {
+    background-color: #198754; /* Bootstrap success color */
+}
